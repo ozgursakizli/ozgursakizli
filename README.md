@@ -28,7 +28,3 @@ with other technologies I'm learning.
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ozgursakizli-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ozgursakizli/)
 
 My CV is available on request via LinkedIn.
-
----
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=ozgursakizli&count_private=true&show_icons=true&theme=dracula)
